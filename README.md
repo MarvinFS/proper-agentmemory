@@ -2,6 +2,8 @@
 
 Proper agentmemory (PAM) is a single-process persistent memory and lesson daemon for AI coding agents. One Node.js process stores curated memories, lessons, and embeddings in a single `node:sqlite` file in WAL mode, ranks results with hybrid BM25 and vector score fusion, serves 5 MCP tools directly over stateless HTTP at `POST /agentmemory/mcp`, and exposes 8 operational REST routes. It has zero runtime npm dependencies and makes zero generative LLM calls.
 
+![Agent autonomously recalling prior research from PAM](assets/pam-recall-example.png)
+
 ## How PAM came to be
 
 I've been using agentmemory by Rohit since it was released on GIT. PAM originally started from [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) `v0.9.28` in July 2026 after semantic search began timing out in production. After merging `v0.9.29` in September, we reworked almost every layer - storage, runtime, indexing, transport, and ranking - into a standalone project of its own.
@@ -114,10 +116,6 @@ Drop this block into each agent's global instructions (this is the live rule set
 ```
 
 In day-to-day work this runs semi-automatically alongside direct prompts in chat. The standing rules handle routine recall and post-fix saves on their own, and we frequently steer the agent directly as well: "check agentmemory on that" when prior context needs to be retrieved, or "add all that to agentmemory" before ending a session when findings need to be saved.
-
-Example of an agent autonomously querying PAM across earlier research sessions at the start of a task:
-
-![Agent autonomously recalling prior research from PAM](assets/pam-recall-example.png)
 
 ## Running voyage-4-nano locally on a CPU-only VM
 
