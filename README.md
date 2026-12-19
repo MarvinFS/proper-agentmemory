@@ -115,6 +115,10 @@ Drop this block into each agent's global instructions (this is the live rule set
 
 In day-to-day work this runs semi-automatically alongside direct prompts in chat. The standing rules handle routine recall and post-fix saves on their own, and we frequently steer the agent directly as well: "check agentmemory on that" when prior context needs to be retrieved, or "add all that to agentmemory" before ending a session when findings need to be saved.
 
+Example of an agent autonomously querying PAM across earlier research sessions at the start of a task:
+
+![Agent autonomously recalling prior research from PAM](assets/pam-recall-example.png)
+
 ## Running voyage-4-nano locally on a CPU-only VM
 
 PAM starts in BM25 keyword-only mode if `OPENAI_EMBEDDING_API_KEY` is unset, so you can boot and test the daemon without an embedding service. To enable hybrid keyword and vector search on an ordinary CPU-only VM with no GPU, `nano-embed/server.py` wraps Voyage AI's open-weights [voyageai/voyage-4-nano](https://huggingface.co/voyageai/voyage-4-nano) model (2,048 dimensions, Apache-2.0) in a 190-line Python stdlib HTTP server speaking OpenAI's `POST /v1/embeddings` format on `127.0.0.1:8901`.
