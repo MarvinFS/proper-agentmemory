@@ -1,0 +1,11 @@
+[Unit]
+Description=Run the agentmemory store snapshot nightly at 04:30 local time
+
+[Timer]
+OnCalendar=*-*-* 04:30:00
+# Nightly only. A night the host slept through is skipped rather than caught up during working hours.
+Persistent=false
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

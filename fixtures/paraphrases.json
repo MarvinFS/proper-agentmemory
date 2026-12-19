@@ -1,0 +1,52 @@
+{
+  "queries": [
+    {
+      "query": "What can stop a reader from renewing a book?",
+      "lessonId": "lsn_v1_68d028563a4712c1"
+    },
+    {
+      "query": "When should the pickup countdown begin?",
+      "lessonId": "lsn_v1_11dd80a84de350a5"
+    },
+    {
+      "query": "How can the worker avoid sending duplicate reminders?",
+      "lessonId": "lsn_v1_7a5b2ee2eeff4806"
+    },
+    {
+      "query": "Why store an item barcode as a string?",
+      "lessonId": "lsn_v1_7bb43224a594c5aa"
+    },
+    {
+      "query": "What should we check before loading a catalog file?",
+      "lessonId": "lsn_v1_ce476122d675301d"
+    },
+    {
+      "query": "Which punctuation should we remove before comparing ISBN values?",
+      "lessonId": "lsn_v1_0a3482f8fe849289"
+    },
+    {
+      "query": "Which setting must survive a palette swap?",
+      "lessonId": "lsn_v1_53385137cb95eccd"
+    },
+    {
+      "query": "How should we draw layers with equal positions?",
+      "lessonId": "lsn_v1_f9c64c4838f4cf9e"
+    },
+    {
+      "query": "How can a single undo reverse an entire brush gesture?",
+      "lessonId": "lsn_v1_eaa46a4b2200d2b0"
+    },
+    {
+      "query": "How do we keep a usable draft if autosave fails?",
+      "lessonId": "lsn_v1_320549b98c11fd5d"
+    },
+    {
+      "query": "How do we avoid stretching gallery previews?",
+      "lessonId": "lsn_v1_c6277ea310a17a68"
+    },
+    {
+      "query": "When should we display a warning about losing transparency?",
+      "lessonId": "lsn_v1_c2e8c4f2f4e92b40"
+    }
+  ]
+}

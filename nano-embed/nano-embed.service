@@ -1,0 +1,22 @@
+[Unit]
+Description=voyage-4-nano local embedding server (OpenAI-compatible, for agentmemory)
+Requires=nano-embed.socket
+After=nano-embed.socket network-online.target
+
+[Service]
+Type=simple
+StateDirectory=nano-embed
+User=nano-embed
+Group=nano-embed
+WorkingDirectory=/opt/nano-embed
+EnvironmentFile=/opt/nano-embed/nano-embed.env
+ExecStartPre=/opt/nano-embed/update.sh
+ExecStart=/opt/nano-embed/venv/bin/python /opt/nano-embed/server.py
+# on-failure, not always: the idle exit is clean (rc 0) and must stay exited
+Restart=on-failure
+RestartSec=3
+# headroom over update.sh's 600s model download timeout plus torch wheel install and selftest in ExecStartPre
+TimeoutStartSec=900
+SyslogIdentifier=nano-embed
+
+# No [Install]: nano-embed.socket is what gets enabled.

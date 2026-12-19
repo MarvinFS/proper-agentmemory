@@ -1,0 +1,32 @@
+{
+  "name": "pam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Proper AgentMemory (PAM) - persistent memory daemon for AI coding agents",
+  "type": "module",
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.mjs",
+    "test": "node scripts/check-env-example.mjs && tsc -p tsconfig.json && tsc -p tsconfig.test.json && vitest run",
+    "test:watch": "vitest",
+    "env:check": "node scripts/check-env-example.mjs"
+  },
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MarvinFS/proper-agentmemory"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.3.1",
+    "@modelcontextprotocol/sdk": "1.32.1",
+    "@types/node": "^25.9.1",
+    "tsdown": "^0.21.10",
+    "tsx": "^4.19.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.6"
+  },
+  "engines": {
+    "node": ">=24.11.0"
+  }
+}

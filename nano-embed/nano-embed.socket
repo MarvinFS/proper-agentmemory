@@ -1,0 +1,9 @@
+[Unit]
+Description=voyage-4-nano local embedding server socket (activates nano-embed.service)
+
+[Socket]
+ListenStream=127.0.0.1:8901
+NoDelay=true
+
+[Install]
+WantedBy=sockets.target

@@ -1,0 +1,413 @@
+{
+  "version": "0.9.29",
+  "exportedAt": "2025-02-01T10:00:00.000Z",
+  "memories": [
+    {
+      "id": "mem_renewals",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Loan renewal limit",
+      "content": "Readers can renew a book twice unless another reader has placed a hold.",
+      "concepts": [
+        "renewals",
+        "loans"
+      ],
+      "files": [],
+      "version": 2,
+      "isLatest": true,
+      "supersedes": [
+        "mem_renewals_first"
+      ]
+    },
+    {
+      "id": "mem_holds",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Hold pickup window",
+      "content": "A hold prevents renewal. The reserved book stays on the pickup shelf for three days after notification.",
+      "concepts": [
+        "holds",
+        "pickup"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_notices",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Reminder delivery",
+      "content": "The reminder worker sends one email at noon on the day before a loan expires.",
+      "concepts": [
+        "reminder",
+        "email"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_barcodes",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Barcode format",
+      "content": "Each physical copy has an eight-digit barcode. The scanner preserves leading zeros.",
+      "concepts": [
+        "barcode",
+        "scanner"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_imports",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Catalog import columns",
+      "content": "The catalog importer requires title, author and ISBN in the CSV header. It accepts a publication year for edition matching.",
+      "concepts": [
+        "catalog",
+        "csv",
+        "isbn"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_duplicates",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Edition matching",
+      "content": "The import job groups duplicate editions by normalized ISBN and publication year.",
+      "concepts": [
+        "isbn",
+        "edition"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_palette",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Palette color format",
+      "content": "The palette stores six-digit RGB colors. Each layer has a separate opacity value.",
+      "concepts": [
+        "palette",
+        "rgb"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_layers",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Layer ordering",
+      "content": "The canvas draws layers in ascending order with the highest number on top. Each layer sets its own opacity.",
+      "concepts": [
+        "layer",
+        "ordering"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_undo",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Undo history size",
+      "content": "The editor keeps the last thirty undo steps for each drawing.",
+      "concepts": [
+        "undo",
+        "history"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_autosave",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Autosave interval",
+      "content": "The editor writes a recovery draft after five seconds of inactivity.",
+      "concepts": [
+        "autosave",
+        "recovery"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_thumbnail",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Thumbnail width",
+      "content": "The gallery creates preview thumbnails at a maximum width of 240 pixels.",
+      "concepts": [
+        "gallery",
+        "thumbnail"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_export",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "type": "fact",
+      "title": "Transparent image export",
+      "content": "PNG export preserves transparency. JPEG export fills transparent areas with white.",
+      "concepts": [
+        "png",
+        "jpeg",
+        "export"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": true,
+      "supersedes": []
+    },
+    {
+      "id": "mem_renewals_first",
+      "createdAt": "2025-01-15T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "type": "fact",
+      "title": "Loan renewal limit",
+      "content": "Readers can renew a book once.",
+      "concepts": [
+        "renewals",
+        "loans"
+      ],
+      "files": [],
+      "version": 1,
+      "isLatest": false,
+      "supersedes": []
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lsn_v1_68d028563a4712c1",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Before granting either of the two allowed loan renewals, check whether another reader has placed a hold on the book.",
+      "context": "Loan renewal limit",
+      "tags": [
+        "renewals",
+        "loans"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_11dd80a84de350a5",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Count the three days on the pickup shelf from the first successful notification.",
+      "context": "Hold pickup window",
+      "tags": [
+        "holds",
+        "pickup"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_7a5b2ee2eeff4806",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Send the reminder email at noon the day before the loan expires. Use the loan and due date to avoid duplicates on retry.",
+      "context": "Reminder delivery",
+      "tags": [
+        "reminder",
+        "email"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_7bb43224a594c5aa",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Read each barcode as text so the scanner keeps leading zeros.",
+      "context": "Barcode format",
+      "tags": [
+        "barcode",
+        "scanner"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_ce476122d675301d",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Check the CSV header for title, author and ISBN before importing catalog records.",
+      "context": "Catalog import columns",
+      "tags": [
+        "catalog",
+        "csv",
+        "isbn"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_0a3482f8fe849289",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Moonleaf",
+      "content": "Strip hyphens from each ISBN and compare the publication year before merging duplicate editions.",
+      "context": "Edition matching",
+      "tags": [
+        "isbn",
+        "edition"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_53385137cb95eccd",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "Store palette colors as six-digit RGB values and preserve layer opacity when swapping colors.",
+      "context": "Palette color format",
+      "tags": [
+        "palette",
+        "rgb"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_f9c64c4838f4cf9e",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "Draw the highest numbered layer on top. Keep the original order when two canvas layers share a position.",
+      "context": "Layer ordering",
+      "tags": [
+        "layer",
+        "ordering"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_eaa46a4b2200d2b0",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "Group brush strokes by gesture so each gesture uses just one of the thirty available undo steps.",
+      "context": "Undo history size",
+      "tags": [
+        "undo",
+        "history"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_320549b98c11fd5d",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "After five idle seconds, finish writing the next recovery draft before discarding the previous autosave.",
+      "context": "Autosave interval",
+      "tags": [
+        "autosave",
+        "recovery"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_c6277ea310a17a68",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "Limit gallery thumbnails to 240 pixels in width and keep the aspect ratio when scaling.",
+      "context": "Thumbnail width",
+      "tags": [
+        "gallery",
+        "thumbnail"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    },
+    {
+      "id": "lsn_v1_c2e8c4f2f4e92b40",
+      "createdAt": "2025-02-01T10:00:00.000Z",
+      "updatedAt": "2025-02-01T10:00:00.000Z",
+      "project": "Pencilbox",
+      "content": "Use PNG export to preserve transparency. Warn before flattening transparent pixels during JPEG export.",
+      "context": "Transparent image export",
+      "tags": [
+        "png",
+        "jpeg",
+        "export"
+      ],
+      "confidence": 0.8,
+      "reinforcements": 0
+    }
+  ],
+  "accessLogs": [
+    {
+      "memoryId": "mem_renewals",
+      "lastAt": "2025-02-01T10:00:00.000Z"
+    },
+    {
+      "memoryId": "lsn_v1_68d028563a4712c1",
+      "lastAt": "2025-02-01T10:00:00.000Z"
+    }
+  ]
+}

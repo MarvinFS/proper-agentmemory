@@ -1,0 +1,34 @@
+Proper agentmemory (PAM)
+https://github.com/MarvinFS/proper-agentmemory
+Copyright (C) 2026 MarvinFS
+
+Licensing (Dual License: AGPL-3.0-only or Commercial)
+-----------------------------------------------------
+Proper agentmemory (PAM) is dual-licensed:
+
+1. Open-source license: GNU Affero General Public License v3.0 only
+   (SPDX-License-Identifier: AGPL-3.0-only; full text in LICENSE).
+   Pursuant to Section 7(b) of the GNU AGPL v3.0, all redistributions of
+   source or object code and all modified versions offered to users over a
+   computer network must preserve the copyright notice above and a visible
+   attribution link to the original repository:
+   https://github.com/MarvinFS/proper-agentmemory
+
+2. Commercial license: If you wish to embed, distribute, or operate
+   Proper agentmemory (PAM) in a proprietary product or commercial hosted
+   service without complying with the source-disclosure and attribution
+   obligations of the GNU AGPL v3.0, you must obtain explicit written
+   commercial permission from the copyright holder (contact MarvinFS via
+   https://github.com/MarvinFS/proper-agentmemory).
+
+Upstream Attribution (Apache License 2.0)
+-----------------------------------------
+Proper agentmemory (PAM) originally grew out of rohitg00/agentmemory
+(v0.9.28 and v0.9.29, https://github.com/rohitg00/agentmemory):
+  Copyright 2026 Rohit Ghumare
+
+Original upstream portions are licensed under the Apache License, Version 2.0
+(full text preserved in LICENSE-APACHE). In compliance with Section 4 of the
+Apache License 2.0, notice is given that the runtime, storage engine,
+transport, indexing, retrieval, and documentation files in this project have
+been substantially modified and reworked by MarvinFS.

@@ -1,0 +1,15 @@
+[Unit]
+Description=agentmemory weekly snapshot then auto-forget (replaced memories, memories and lessons unused for AGENTMEMORY_IDLE_DAYS)
+# The daemon has no forget timer of its own (an in-process interval would restart from zero on every
+# daemon restart, so a weekly one might never fire). This timer is the only trigger.
+After=agentmemory.service
+
+[Service]
+Type=oneshot
+User=root
+Environment=AGENTMEMORY_SECRET_FILE=/etc/agentmemory/auth-secret
+# A fresh snapshot right before the deletions; a failed backup stops the run before forget.
+Environment=AGENTMEMORY_MAINTENANCE_STEPS=backup,forget
+ExecStart=/usr/local/sbin/agentmemory-maintenance.sh
+# Worst case: 900 s readiness wait + two 300 s calls = 1500 s, plus overhead.
+TimeoutStartSec=1800

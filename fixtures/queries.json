@@ -1,0 +1,208 @@
+{
+  "queries": [
+    {
+      "query": "How many loan renewals can a reader request?",
+      "labels": {
+        "mem_renewals": 2,
+        "mem_holds": 1,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "How long does a reserved book stay on the pickup shelf?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 2,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "When does the reminder worker send email?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 2,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "Does the barcode scanner preserve leading zeros?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 2,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "Which CSV header columns does the catalog importer require?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 2,
+        "mem_duplicates": 1,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "How do we group duplicate editions by ISBN?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 1,
+        "mem_duplicates": 2,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "What color format does the palette store?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 2,
+        "mem_layers": 1,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "Which canvas layer appears on top?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 2,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "How many undo steps does the editor keep?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 2,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "How long until autosave writes a recovery draft?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 2,
+        "mem_thumbnail": 0,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "What is the maximum thumbnail width in the gallery?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 0,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 2,
+        "mem_export": 0
+      }
+    },
+    {
+      "query": "Which image export format preserves transparency?",
+      "labels": {
+        "mem_renewals": 0,
+        "mem_holds": 0,
+        "mem_notices": 0,
+        "mem_barcodes": 0,
+        "mem_imports": 0,
+        "mem_duplicates": 0,
+        "mem_palette": 1,
+        "mem_layers": 0,
+        "mem_undo": 0,
+        "mem_autosave": 0,
+        "mem_thumbnail": 0,
+        "mem_export": 2
+      }
+    }
+  ]
+}

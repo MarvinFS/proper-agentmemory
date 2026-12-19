@@ -1,0 +1,13 @@
+[Unit]
+Description=Run agentmemory auto-forget weekly, Sunday 05:15 local time
+
+[Timer]
+# After the 04:30 nightly backup, which ends by 04:50 in the worst case (900 s readiness wait + one
+# 300 s call). A run that still found the maintenance lock taken would exit 3 and wait a week.
+OnCalendar=Sun *-*-* 05:15:00
+# Caught up after a missed Sunday: the pass is cheap and deletes only what is past its window.
+Persistent=true
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

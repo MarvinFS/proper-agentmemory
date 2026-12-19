@@ -1,0 +1,27 @@
+[Unit]
+Description=agentmemory daemon
+After=network.target
+
+[Service]
+Type=simple
+User=agentmemory
+Group=agentmemory
+WorkingDirectory=/opt/agentmemory
+StateDirectory=agentmemory
+StateDirectoryMode=0700
+Environment=AGENTMEMORY_SQLITE_PATH=/var/lib/agentmemory/agentmemory.sqlite
+Environment=AGENTMEMORY_HOST=127.0.0.1
+EnvironmentFile=/etc/agentmemory/auth-secret
+EnvironmentFile=-/etc/agentmemory/options
+ExecStart=/usr/bin/node --enable-source-maps /opt/agentmemory/dist/index.mjs
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=20
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

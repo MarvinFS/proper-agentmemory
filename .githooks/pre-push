@@ -1,0 +1,10 @@
+#!/bin/sh
+# Activate once per clone:
+#   git config core.hooksPath .githooks
+# Before a push it runs the test suite (`npm test`: the .env.example sync check,
+# the strict typecheck of src/, the typecheck of src/ and test/, then vitest)
+# and then exercises the production build.
+set -e
+npm test
+npm run build
+node ops/smoke.mjs dist
